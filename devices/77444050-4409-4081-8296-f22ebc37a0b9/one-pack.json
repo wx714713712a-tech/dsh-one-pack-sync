@@ -1,0 +1,26 @@
+{
+  "schema": 2,
+  "updatedAt": "2026-12-07T02:23:58.126Z",
+  "device": {
+    "id": "77444050-4409-4081-8296-f22ebc37a0b9",
+    "name": "DESKTOP-F22AM7E",
+    "platform": "win32"
+  },
+  "sections": {
+    "plugins": {
+      "bundles": 18,
+      "plugins": 240,
+      "enabledBundles": 10,
+      "files": 1
+    },
+    "settings": {
+      "entries": 12,
+      "redacted": 69,
+      "files": 1
+    }
+  },
+  "files": {
+    "devices/77444050-4409-4081-8296-f22ebc37a0b9/plugins/bundles.json": "ff655c2d4ddc33d02eb948301485b188b1788502a7d2d56f10d343c1fc10f5fe",
+    "devices/77444050-4409-4081-8296-f22ebc37a0b9/settings/config.json": "edf531a33514a50382d96b24c30cacf5d6dc990526e91a6a43c2845fa4fc96a4"
+  }
+}

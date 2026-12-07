@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "updatedAt": "2026-12-07T02:23:58.126Z",
+  "devices": {
+    "77444050-4409-4081-8296-f22ebc37a0b9": {
+      "name": "DESKTOP-F22AM7E",
+      "platform": "win32",
+      "updatedAt": "2026-12-07T02:23:58.126Z",
+      "sections": {
+        "plugins": {
+          "bundles": 18,
+          "plugins": 240,
+          "enabledBundles": 10,
+          "files": 1
+        },
+        "settings": {
+          "entries": 12,
+          "redacted": 69,
+          "files": 1
+        }
+      },
+      "manifest": "devices/77444050-4409-4081-8296-f22ebc37a0b9/one-pack.json"
+    }
+  }
+}

@@ -1,0 +1,3047 @@
+{
+  "schema": 1,
+  "device": {
+    "id": "77444050-4409-4081-8296-f22ebc37a0b9",
+    "name": "DESKTOP-F22AM7E",
+    "platform": "win32"
+  },
+  "entries": {
+    "include:agent-default-model": {
+      "name": "include:agent-default-model",
+      "override": {
+        "provider": "workbuddy",
+        "model": "hy4flash-free"
+      }
+    },
+    "include:llm-pi-ai": {
+      "name": "include:llm-pi-ai",
+      "override": {
+        "providers": {
+          "agnes": {
+            "displayName": "agnes",
+            "apiKeyEnv": "***",
+            "api": "openai-completions",
+            "baseURL": "https://apihub.agnes-ai.com/v1",
+            "models": [
+              {
+                "id": "agnes-3.0-flash",
+                "name": "agnes-3.0-flash"
+              }
+            ]
+          },
+          "lobsterai-plan": {
+            "displayName": "LobsterAI · 套餐",
+            "apiKeyEnv": "***",
+            "api": "openai-completions",
+            "baseURL": "http://127.0.0.1:62311/v1",
+            "models": [
+              {
+                "id": "yd-fast",
+                "name": "快速",
+                "contextWindow": 400000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "yd-ultra",
+                "name": "旗舰",
+                "contextWindow": 400000
+              },
+              {
+                "id": "deepseek-flash",
+                "name": "DeepSeek-V4.1-Flash",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "deepseek-v4-pro",
+                "name": "DeepSeek-V4-Pro",
+                "contextWindow": 1000000
+              },
+              {
+                "id": "glm-5.3-flashx",
+                "name": "GLM-5.3-FlashX",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "glm-5.3-flash",
+                "name": "GLM-5.3-Flash",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "glm-5.3",
+                "name": "GLM-5.3",
+                "contextWindow": 1000000
+              },
+              {
+                "id": "kimi-k3.1-pro",
+                "name": "Kimi-K3.1-Pro",
+                "contextWindow": 1048576,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "kimi-k2.8-preview",
+                "name": "Kimi-K2.8-Preview",
+                "contextWindow": 262144,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "MiniMax-M3.1-Flash",
+                "name": "MiniMax-M3.1-Flash",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "MiniMax-M3",
+                "name": "MiniMax-M3",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "qwen3.8-max",
+                "name": "Qwen3.8-Max",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "qwen3.8-flash",
+                "name": "Qwen3.8-Flash",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "qwen3.8-omni-flash",
+                "name": "Qwen3.8-Omni-Flash",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "doubao-seed-2-1-pro-260915",
+                "name": "Doubao-Seed-2.1-Pro",
+                "contextWindow": 256000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "kimi-k3.1-pro-highspeed",
+                "name": "Kimi-K3.1-Pro-Highspeed",
+                "contextWindow": 1048576,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "deepseek-v4-flash-vision-exp",
+                "name": "DeepSeek-V4-Flash-Vision-Exp",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "deepseek-v4-flash",
+                "name": "DeepSeek-V4-Flash",
+                "contextWindow": 1000000
+              },
+              {
+                "id": "MiniMax-M2.7",
+                "name": "MiniMax-M2.7"
+              },
+              {
+                "id": "qwen3.7-max",
+                "name": "Qwen3.7-Max",
+                "contextWindow": 1000000
+              },
+              {
+                "id": "qwen3.7-plus",
+                "name": "Qwen3.7-Plus",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "qwen3.6-plus",
+                "name": "Qwen3.6-Plus",
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "qwen3.5-plus-2026-04-20",
+                "name": "Qwen3.5-plus",
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "kimi-k2.7-code-highspeed",
+                "name": "Kimi-K2.7-Code-Highspeed",
+                "contextWindow": 262144,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "kimi-k3",
+                "name": "Kimi-K3",
+                "contextWindow": 1048576,
+                "maxTokens": "***",
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "kimi-k2.6",
+                "name": "Kimi-K2.6",
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "kimi-k2.7-code",
+                "name": "Kimi-K2.7-Code",
+                "contextWindow": 262144,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "kimi-k2.5",
+                "name": "Kimi-K2.5",
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "glm-5.2",
+                "name": "GLM-5.2",
+                "contextWindow": 1000000
+              },
+              {
+                "id": "glm-5.1",
+                "name": "GLM-5.1"
+              },
+              {
+                "id": "glm-5v-turbo",
+                "name": "GLM-5V-Turbo",
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "glm-5",
+                "name": "GLM-5"
+              },
+              {
+                "id": "doubao-seed-2-1-turbo-260628",
+                "name": "Doubao-Seed-2.1-Turbo",
+                "contextWindow": 256000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "doubao-seed-2-0-code-preview-260215",
+                "name": "Doubao-Seed-2.0-Code",
+                "input": [
+                  "text",
+                  "image"
+                ]
+              }
+            ]
+          },
+          "lobsterai-custom-12": {
+            "displayName": "LobsterAI · BAI-1 wx714713712a@gmail.com",
+            "apiKeyEnv": "***",
+            "api": "openai-completions",
+            "baseURL": "https://api.b.ai/v1",
+            "models": [
+              {
+                "id": "glm-5.3-flash",
+                "name": "glm-5.3-flash",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "mimo-v2.5",
+                "name": "mimo-v2.5",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "qwen3.8-flash",
+                "name": "qwen3.8-flash",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "hy3",
+                "name": "hy3",
+                "input": [
+                  "text",
+                  "image"
+                ]
+              }
+            ]
+          },
+          "lobsterai-custom-13": {
+            "displayName": "LobsterAI · BAI-2",
+            "apiKeyEnv": "***",
+            "api": "openai-completions",
+            "baseURL": "https://api.b.ai/v1",
+            "models": [
+              {
+                "id": "glm-5.3-flash",
+                "name": "glm-5.3-flash",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "mimo-v2.5",
+                "name": "mimo-v2.5",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "qwen3.8-flash",
+                "name": "qwen3.8-flash",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "hy3",
+                "name": "hy3",
+                "input": [
+                  "text",
+                  "image"
+                ]
+              }
+            ]
+          },
+          "lobsterai-custom-14": {
+            "displayName": "LobsterAI · tokenharbor",
+            "apiKeyEnv": "***",
+            "api": "openai-completions",
+            "baseURL": "https://tokenharbor.ai/v1",
+            "models": [
+              {
+                "id": "deepseek-v4.1-flash:free",
+                "name": "deepseek-v4.1-flash:free",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "mimo-v2.5:free",
+                "name": "mimo-v2.5:free",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              }
+            ]
+          },
+          "opencode-go": {
+            "apiKeyEnv": "***",
+            "api": "openai-completions",
+            "baseURL": "https://opencode.ai/inference/go/v1",
+            "models": [
+              {
+                "id": "deepseek-v4.1-flash",
+                "name": "DeepSeek V4.1 Flash",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "beam-free",
+                "name": "Beam Free",
+                "contextWindow": 1048576,
+                "maxTokens": "***",
+                "input": [
+                  "text"
+                ]
+              },
+              {
+                "id": "iceman-contributor-free",
+                "name": "Iceman Contributor Free",
+                "contextWindow": 262144,
+                "maxTokens": "***",
+                "input": [
+                  "text"
+                ]
+              }
+            ]
+          },
+          "opencode-console": {
+            "displayName": "OpenCode Console · 按量付费",
+            "apiKeyEnv": "***",
+            "api": "openai-completions",
+            "baseURL": "https://opencode.ai/inference/openai/v1",
+            "models": [
+              {
+                "id": "deepseek-v4.1-flash",
+                "name": "DeepSeek V4.1 Flash (Console)",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "glm-5.3-flash",
+                "name": "GLM 5.3 Flash (Console)",
+                "contextWindow": 1000000,
+                "input": [
+                  "text",
+                  "image"
+                ]
+              },
+              {
+                "id": "kimi-k2.6",
+                "name": "Kimi K2.6 (Console)",
+                "contextWindow": 1000000
+              },
+              {
+                "id": "claude-sonnet-4.6",
+                "name": "Claude Sonnet 4.6 (Console)",
+                "contextWindow": 200000
+              }
+            ]
+          }
+        }
+      }
+    },
+    "include:skill-filesystem": {
+      "name": "include:skill-filesystem",
+      "override": {
+        "customSkillDirs": [
+          "C:\\Users\\win\\.workbuddy\\skills",
+          "C:\\Users\\win\\.workbuddy\\skills\\1.外贸客户开发",
+          "C:\\Users\\win\\.workbuddy\\skills\\2.海外走访",
+          "C:\\Users\\win\\.workbuddy\\skills\\3.海关数据",
+          "C:\\Users\\win\\.workbuddy\\skills\\4.阿里询盘",
+          "C:\\Users\\win\\.workbuddy\\skills\\5.液压型号解读",
+          "C:\\Users\\win\\.workbuddy\\skills\\6.钉钉表格基建",
+          "C:\\Users\\win\\.workbuddy\\skills\\API封装",
+          "C:\\Users\\win\\.workbuddy\\skills\\WB运维",
+          "C:\\Users\\win\\.workbuddy\\skills\\skill治理",
+          "C:\\Users\\win\\.workbuddy\\skills\\工具箱",
+          "C:\\Users\\win\\.workbuddy\\skills\\开发支撑"
+        ]
+      }
+    },
+    "include:web": {
+      "name": "include:web",
+      "override": {
+        "fetchProvider": "http"
+      }
+    },
+    "include:llm-deepseek": {
+      "name": "include:llm-deepseek",
+      "override": {
+        "models": []
+      }
+    },
+    "include:ui-settings-account": {
+      "name": "include:ui-settings-account",
+      "override": {
+        "version": 1,
+        "step": "done",
+        "usage": "detailed",
+        "developerTools": true,
+        "purpose": null,
+        "process": "standard",
+        "completion": "api-key"
+      }
+    },
+    "include:ui-settings": {
+      "name": "include:ui-settings",
+      "override": {
+        "enabled": true
+      }
+    },
+    "include:ui-settings-general": {
+      "name": "include:ui-settings-general",
+      "override": {
+        "welcomeNoticeVersion": "2026-08-13.1"
+      }
+    },
+    "include:ui-chat": {
+      "name": "include:ui-chat",
+      "override": {
+        "transcriptView": "standard",
+        "performanceUsage": "detailed"
+      }
+    },
+    "include:dsh-connect-workbuddy": {
+      "name": "include:dsh-connect-workbuddy",
+      "override": {
+        "accounts": {
+          "cn": "501800766b0194282677720b",
+          "global": "2d6fb720281797d7e8a11161"
+        },
+        "regions": {
+          "global": {
+            "enabled": true,
+            "showCreditsInMainUi": true,
+            "showNewModelsInMainUi": true,
+            "creditPosition": "composer",
+            "lastCatalog": [
+              {
+                "id": "fast-model",
+                "name": "Fast",
+                "contextWindow": 200000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.34,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "medium",
+                  "canDisableThinking": true
+                }
+              },
+              {
+                "id": "balanced-model",
+                "name": "Balanced",
+                "contextWindow": 256000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.59,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "medium",
+                  "canDisableThinking": true
+                }
+              },
+              {
+                "id": "primary-model",
+                "name": "Primary",
+                "contextWindow": 272000,
+                "maxTokens": "***",
+                "creditMultiplier": 3.31,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                }
+              },
+              {
+                "id": "hy4-preview",
+                "name": "Hy4 Preview",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.29,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "high"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                }
+              },
+              {
+                "id": "hy3",
+                "name": "Hy3",
+                "contextWindow": 192000,
+                "maxTokens": "***",
+                "creditMultiplier": 0,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                }
+              },
+              {
+                "id": "deepseek-v4.1-flash",
+                "name": "Deepseek-V4.1-Flash",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high"
+                },
+                "promos": [
+                  {
+                    "id": "deepseek-v4.1-flash-free-now",
+                    "source": "promotion",
+                    "modelIds": [
+                      "deepseek-v4.1-flash"
+                    ],
+                    "badge": {
+                      "label": "Free now",
+                      "color": "#FF0000",
+                      "display": "activeOnly"
+                    },
+                    "schedule": {
+                      "timezone": "Asia/Shanghai",
+                      "validFrom": 1796054400000,
+                      "validUntil": 1797264000000
+                    },
+                    "discount": {
+                      "multiplier": 0,
+                      "displayMode": "replace"
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "deepseek-v4.1-flash-sg",
+                "name": "Deepseek-V4.1-Flash",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.03,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high"
+                }
+              },
+              {
+                "id": "gpt-6-astra",
+                "name": "GPT-6-Astra",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 6.67,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "gpt-6.1-sol",
+                "name": "GPT-6.1-Sol",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 1.33,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh"
+                  ],
+                  "defaultEffort": "high"
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "gpt-6-sol",
+                "name": "GPT-6-Sol",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 1.33,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh"
+                  ],
+                  "defaultEffort": "high"
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "gpt-6-luna",
+                "name": "GPT-6-Luna",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.07,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh"
+                  ],
+                  "defaultEffort": "high"
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "gpt-5.6-sol",
+                "name": "GPT-5.6-Sol",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 3.47,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "gpt-5.6-terra",
+                "name": "GPT-5.6-Terra",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 1.39,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "gpt-5.6-luna",
+                "name": "GPT-5.6-Luna",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.14,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "gpt-5.5",
+                "name": "GPT-5.5",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 3.31,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                }
+              },
+              {
+                "id": "gpt-5.4",
+                "name": "GPT-5.4",
+                "contextWindow": 272000,
+                "maxTokens": "***",
+                "creditMultiplier": 1.65,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                }
+              },
+              {
+                "id": "grok-4.7",
+                "name": "Grok-4.7",
+                "contextWindow": 500000,
+                "maxTokens": "***",
+                "creditMultiplier": 1.9,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh"
+                  ],
+                  "defaultEffort": "high"
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "gemini-3.8-flash",
+                "name": "Gemini-3.8-Flash",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.95,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high"
+                  ],
+                  "defaultEffort": "medium"
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "glm-5.3-flash",
+                "name": "GLM-5.3-Flash",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.08,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                }
+              },
+              {
+                "id": "glm-5.3",
+                "name": "GLM-5.3",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.69,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                }
+              },
+              {
+                "id": "glm-5.2",
+                "name": "GLM-5.2",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.79,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "high",
+                    "xhigh"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                }
+              },
+              {
+                "id": "minimax-m3.1-flash",
+                "name": "MiniMax-M3.1-Flash",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.08,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "max",
+                  "canDisableThinking": false
+                }
+              },
+              {
+                "id": "kimi-k3.1-pro",
+                "name": "Kimi-K3.1-Pro",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.97,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "kimi-k3.1-pro-highspeed",
+                "name": "Kimi-K3.1-Pro-Highspeed",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 1.56,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "kimi-k3",
+                "name": "Kimi-K3",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 1.62,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "medium",
+                  "canDisableThinking": true
+                }
+              },
+              {
+                "id": "max-model",
+                "name": "Max",
+                "contextWindow": 272000,
+                "maxTokens": "***",
+                "creditMultiplier": 1.33,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                }
+              },
+              {
+                "id": "hy4std",
+                "name": "Hy4",
+                "contextWindow": 960000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.29,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "high"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                }
+              },
+              {
+                "id": "hy4flash",
+                "name": "Hy4 flash",
+                "contextWindow": 960000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.03,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "high"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                }
+              },
+              {
+                "id": "hy4flash-free",
+                "name": "Hy4 flash",
+                "contextWindow": 960000,
+                "maxTokens": "***",
+                "creditMultiplier": 0,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "high"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "promos": [
+                  {
+                    "id": "hy4-flash-free-trial-202611",
+                    "source": "promotion",
+                    "modelIds": [
+                      "hy4flash-free"
+                    ],
+                    "badge": {
+                      "label": "Free now",
+                      "color": "#FF0000",
+                      "display": "activeOnly"
+                    },
+                    "hover": {
+                      "textZh": "Nov 16–Dec 31: Receive a daily free allowance. Subscribers enjoy higher quotas."
+                    },
+                    "schedule": {
+                      "timezone": "Asia/Shanghai",
+                      "validFrom": 1794758400000,
+                      "validUntil": 1798732800000
+                    },
+                    "discount": {
+                      "multiplier": 0,
+                      "displayMode": "replace"
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "minimax-m4",
+                "name": "MiniMax-M4",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.35,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "descriptionZh": "MiniMax 全新旗舰模型，办公场景王者，支持长程编码，Coding to Everything",
+                "descriptionEn": "MiniMax's new flagship model, built for office tasks and long-horizon coding. From Coding to Everything.",
+                "supportsToolCall": true
+              },
+              {
+                "id": "gpt-6.2-astra",
+                "name": "GPT-6.2-Astra",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 4.34,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "gpt-6.2-sol",
+                "name": "GPT-6.2-Sol",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 1.09,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "gpt-6.1-terra",
+                "name": "GPT-6.1-Terra",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.54,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                },
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "gemini-4-hydrogen",
+                "name": "Gemini-4-Hydrogen",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 1.38,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "descriptionZh": "适用于日常编码、交互式 Web 应用、工具调用型智能体、多模态文档工作流以及并行子智能体执行",
+                "descriptionEn": "Built for everyday coding, interactive web apps, tool-using agents, multimodal document workflows, and parallel subagent execution.",
+                "supportsToolCall": true,
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "gemini-4-argon",
+                "name": "Gemini-4-Argon",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 2.04,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high"
+                  ],
+                  "defaultEffort": "medium",
+                  "canDisableThinking": false
+                },
+                "descriptionZh": "为软件工程、企业知识工作、网络安全防御等复杂工作流提供前沿性能",
+                "descriptionEn": "Frontier performance for complex workflows — software engineering, enterprise knowledge work, cybersecurity defense.",
+                "supportsToolCall": true,
+                "promos": [
+                  {
+                    "id": "gpt-pro-only",
+                    "source": "tier",
+                    "modelIds": [
+                      "gpt-6.2-astra",
+                      "gpt-6-astra",
+                      "gpt-6.2-sol",
+                      "gpt-6.1-sol",
+                      "gpt-6-sol",
+                      "gpt-6.1-terra",
+                      "gpt-6-luna",
+                      "gpt-5.6-sol",
+                      "gpt-5.6-terra",
+                      "gpt-5.6-luna",
+                      "grok-4.7",
+                      "gemini-3.8-flash",
+                      "gemini-4-hydrogen",
+                      "gemini-4-argon",
+                      "kimi-k3.1-pro",
+                      "kimi-k3.1-pro-highspeed"
+                    ],
+                    "badge": {
+                      "label": "Pro Only",
+                      "labelEn": "Pro Only",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "模型仅面向 Pro 用户开放。",
+                      "textEn": "Exclusive to Pro subscribers."
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "glm-5.4",
+                "name": "GLM-5.4",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.69,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                }
+              },
+              {
+                "id": "step-5",
+                "name": "Step-5",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.33,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "descriptionZh": "阶跃 StepFun 面向真实任务的新一代旗舰基模",
+                "descriptionEn": "StepFun's flagship model, built for agents that do real work.",
+                "supportsToolCall": true
+              }
+            ],
+            "enabledModelIds": [
+              "hy4flash-free",
+              "deepseek-v4.1-flash"
+            ],
+            "imageModelIds": [
+              "deepseek-v4.1-flash",
+              "glm-5.3-flash",
+              "minimax-m3.1-flash",
+              "hy4flash-free"
+            ],
+            "preferredImageModel": "",
+            "cnBase": "",
+            "imageToolEnabled": false,
+            "videoToolEnabled": false,
+            "preferredVideoModels": {},
+            "offModelIds": [],
+            "imageSelectionExplicit": true,
+            "contextBudgets": {
+              "deepseek-v4.1-flash": 1000000,
+              "deepseek-v4.1-flash-sg": 1000000
+            },
+            "defaultThinkingEfforts": {},
+            "pool": {
+              "enabled": false,
+              "targetModelId": "hy4flash-free",
+              "probeInputTokens": "***",
+              "memberAccountIds": [
+                "2d6fb720281797d7e8a11161",
+                "573fae3f430ab76d4f7e5952",
+                "caf77a7adb3322c78726c23d"
+              ],
+              "autoCheckin": false,
+              "growthRedeem": false,
+              "growthActivity": false,
+              "orderAccountIds": []
+            }
+          },
+          "cn": {
+            "enabled": true,
+            "showCreditsInMainUi": true,
+            "showNewModelsInMainUi": false,
+            "creditPosition": "composer",
+            "lastCatalog": [
+              {
+                "id": "hy4std",
+                "name": "Hy4",
+                "contextWindow": 960000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.29,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "high"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                }
+              },
+              {
+                "id": "hy4flash-free",
+                "name": "Hy4 flash",
+                "contextWindow": 960000,
+                "maxTokens": "***",
+                "creditMultiplier": 0,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "high"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "promos": [
+                  {
+                    "id": "hy4-flash-free-trial-202611",
+                    "source": "promotion",
+                    "modelIds": [
+                      "hy4flash-free"
+                    ],
+                    "badge": {
+                      "label": "限时免费",
+                      "color": "#009273",
+                      "display": "activeOnly"
+                    },
+                    "hover": {
+                      "textZh": "11月16日–11月30日，每日赠送免费额度。"
+                    },
+                    "schedule": {
+                      "timezone": "Asia/Shanghai",
+                      "validFrom": 1794758400000,
+                      "validUntil": 1796054400000
+                    },
+                    "discount": {
+                      "multiplier": 0,
+                      "displayMode": "replace"
+                    },
+                    "priority": 200
+                  },
+                  {
+                    "id": "hy4-flash-free-trial-202612",
+                    "source": "promotion",
+                    "modelIds": [
+                      "hy4flash-free"
+                    ],
+                    "badge": {
+                      "label": "限时免费",
+                      "color": "#FF0000",
+                      "display": "activeOnly"
+                    },
+                    "hover": {
+                      "textZh": "12月1日–12月31日，每日赠送免费额度，订阅用户享更高配额。"
+                    },
+                    "schedule": {
+                      "timezone": "Asia/Shanghai",
+                      "validFrom": 1796054400000,
+                      "validUntil": 1798732800000
+                    },
+                    "discount": {
+                      "multiplier": 0,
+                      "displayMode": "replace"
+                    },
+                    "priority": 200
+                  }
+                ]
+              },
+              {
+                "id": "hy4flash",
+                "name": "Hy4 flash",
+                "contextWindow": 960000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.03,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "high"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                }
+              },
+              {
+                "id": "minimax-m4",
+                "name": "MiniMax-M4",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.35,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "descriptionZh": "MiniMax 全新旗舰模型，办公场景王者，支持长程编码，Coding to Everything",
+                "descriptionEn": "MiniMax's new flagship model, built for office tasks and long-horizon coding. From Coding to Everything.",
+                "supportsToolCall": true
+              },
+              {
+                "id": "deepseek-v4.1-flash",
+                "name": "DeepSeek-V4.1-Flash",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.11,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                },
+                "promos": [
+                  {
+                    "id": "ds-discount-daytime-badge-202608",
+                    "source": "promotion",
+                    "modelIds": [
+                      "deepseek-v4-flash-ioa",
+                      "deepseek-v4.1-flash",
+                      "deepseek-v4-pro-ioa",
+                      "deepseek-v4-flash",
+                      "deepseek-v4-pro"
+                    ],
+                    "badge": {
+                      "label": "夜间折扣",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "周一至周五 09:00–12:00、14:00–18:00 属高峰原价，非高峰期积分5折"
+                    },
+                    "schedule": {
+                      "timezone": "Asia/Shanghai",
+                      "daily": [
+                        {
+                          "start": "0:00",
+                          "end": "23:59"
+                        }
+                      ]
+                    },
+                    "priority": 50
+                  }
+                ]
+              },
+              {
+                "id": "glm-5.4",
+                "name": "GLM-5.4",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.69,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                },
+                "descriptionZh": "原生多模态模型，擅长视觉理解与专业任务",
+                "descriptionEn": "Native multimodal model, excelling at visual understanding and professional tasks.",
+                "supportsToolCall": true,
+                "promos": [
+                  {
+                    "id": "tier-standard-2026q3",
+                    "source": "tier",
+                    "modelIds": [
+                      "glm-5.4",
+                      "glm-5.3",
+                      "glm-5.3-flash",
+                      "kimi-k2.8-preview",
+                      "kimi-k3.1-pro"
+                    ],
+                    "badge": {
+                      "label": "订阅优先"
+                    },
+                    "hover": {
+                      "textZh": "资源紧张，订阅会员享受优先调度。",
+                      "textEn": "Resources are constrained, subscribers receive priority scheduling."
+                    },
+                    "priority": 20
+                  }
+                ]
+              },
+              {
+                "id": "glm-5.3",
+                "name": "GLM-5.3",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.69,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "promos": [
+                  {
+                    "id": "tier-standard-2026q3",
+                    "source": "tier",
+                    "modelIds": [
+                      "glm-5.4",
+                      "glm-5.3",
+                      "glm-5.3-flash",
+                      "kimi-k2.8-preview",
+                      "kimi-k3.1-pro"
+                    ],
+                    "badge": {
+                      "label": "订阅优先"
+                    },
+                    "hover": {
+                      "textZh": "资源紧张，订阅会员享受优先调度。",
+                      "textEn": "Resources are constrained, subscribers receive priority scheduling."
+                    },
+                    "priority": 20
+                  }
+                ]
+              },
+              {
+                "id": "glm-5.3-flash",
+                "name": "GLM-5.3-Flash",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.08,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "promos": [
+                  {
+                    "id": "tier-standard-2026q3",
+                    "source": "tier",
+                    "modelIds": [
+                      "glm-5.4",
+                      "glm-5.3",
+                      "glm-5.3-flash",
+                      "kimi-k2.8-preview",
+                      "kimi-k3.1-pro"
+                    ],
+                    "badge": {
+                      "label": "订阅优先"
+                    },
+                    "hover": {
+                      "textZh": "资源紧张，订阅会员享受优先调度。",
+                      "textEn": "Resources are constrained, subscribers receive priority scheduling."
+                    },
+                    "priority": 20
+                  }
+                ]
+              },
+              {
+                "id": "glm-5.2",
+                "name": "GLM-5.2",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.79,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "high",
+                    "xhigh"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                },
+                "promos": [
+                  {
+                    "id": "glm-52-night-discount-202607",
+                    "source": "promotion",
+                    "modelIds": [
+                      "glm-5.2"
+                    ],
+                    "badge": {
+                      "label": "夜间折扣",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "每晚 23:00—次日 8:00 积分限时立减，错峰用更省"
+                    },
+                    "schedule": {
+                      "timezone": "Asia/Shanghai",
+                      "daily": [
+                        {
+                          "start": "23:00",
+                          "end": "7:50"
+                        }
+                      ]
+                    },
+                    "discount": {
+                      "multiplier": 0.5,
+                      "displayMode": "strikethrough"
+                    },
+                    "priority": 100
+                  },
+                  {
+                    "id": "glm-52-night-discount-daytime-badge-202607",
+                    "source": "promotion",
+                    "modelIds": [
+                      "glm-5.2"
+                    ],
+                    "badge": {
+                      "label": "夜间折扣",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "每晚 23:00—次日 8:00 积分限时立减，错峰用更省"
+                    },
+                    "schedule": {
+                      "timezone": "Asia/Shanghai",
+                      "daily": [
+                        {
+                          "start": "7:50",
+                          "end": "23:00"
+                        }
+                      ]
+                    },
+                    "priority": 50
+                  }
+                ]
+              },
+              {
+                "id": "space-bunny",
+                "name": "Space-Bunny",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.08,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "max",
+                  "canDisableThinking": false
+                },
+                "promos": [
+                  {
+                    "id": "space-bunny-discount-202610",
+                    "source": "promotion",
+                    "modelIds": [
+                      "space-bunny"
+                    ],
+                    "badge": {
+                      "label": "限时折扣",
+                      "shortLabel": "折扣",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "10月2日-10月7日，享限时折扣。"
+                    },
+                    "schedule": {
+                      "timezone": "Asia/Shanghai",
+                      "validFrom": 1790870400000,
+                      "validUntil": 1791388800000
+                    },
+                    "priority": 100
+                  }
+                ]
+              },
+              {
+                "id": "minimax-m3.1-flash",
+                "name": "MiniMax-M3.1-Flash",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.08,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "max",
+                  "canDisableThinking": false
+                }
+              },
+              {
+                "id": "kimi-k3.1-pro",
+                "name": "Kimi-K3.1-Pro",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.97,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "promos": [
+                  {
+                    "id": "tier-standard-2026q3",
+                    "source": "tier",
+                    "modelIds": [
+                      "glm-5.4",
+                      "glm-5.3",
+                      "glm-5.3-flash",
+                      "kimi-k2.8-preview",
+                      "kimi-k3.1-pro"
+                    ],
+                    "badge": {
+                      "label": "订阅优先"
+                    },
+                    "hover": {
+                      "textZh": "资源紧张，订阅会员享受优先调度。",
+                      "textEn": "Resources are constrained, subscribers receive priority scheduling."
+                    },
+                    "priority": 20
+                  }
+                ]
+              },
+              {
+                "id": "kimi-k3-1",
+                "name": "Kimi-K3",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 1.62,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                }
+              },
+              {
+                "id": "kimi-k2.8-preview",
+                "name": "Kimi-K2.8-Preview",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.77,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "high",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                },
+                "promos": [
+                  {
+                    "id": "tier-standard-2026q3",
+                    "source": "tier",
+                    "modelIds": [
+                      "glm-5.4",
+                      "glm-5.3",
+                      "glm-5.3-flash",
+                      "kimi-k2.8-preview",
+                      "kimi-k3.1-pro"
+                    ],
+                    "badge": {
+                      "label": "订阅优先"
+                    },
+                    "hover": {
+                      "textZh": "资源紧张，订阅会员享受优先调度。",
+                      "textEn": "Resources are constrained, subscribers receive priority scheduling."
+                    },
+                    "priority": 20
+                  }
+                ]
+              },
+              {
+                "id": "deepseek-v4-pro",
+                "name": "DeepSeek-V4-Pro",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.51,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "high",
+                    "xhigh"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                },
+                "promos": [
+                  {
+                    "id": "ds-discount-daytime-badge-202608",
+                    "source": "promotion",
+                    "modelIds": [
+                      "deepseek-v4-flash-ioa",
+                      "deepseek-v4.1-flash",
+                      "deepseek-v4-pro-ioa",
+                      "deepseek-v4-flash",
+                      "deepseek-v4-pro"
+                    ],
+                    "badge": {
+                      "label": "夜间折扣",
+                      "color": "#009273"
+                    },
+                    "hover": {
+                      "textZh": "周一至周五 09:00–12:00、14:00–18:00 属高峰原价，非高峰期积分5折"
+                    },
+                    "schedule": {
+                      "timezone": "Asia/Shanghai",
+                      "daily": [
+                        {
+                          "start": "0:00",
+                          "end": "23:59"
+                        }
+                      ]
+                    },
+                    "priority": 50
+                  }
+                ]
+              },
+              {
+                "id": "step-5",
+                "name": "Step-5",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.33,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                },
+                "descriptionZh": "阶跃 StepFun 面向真实任务的新一代旗舰基模",
+                "descriptionEn": "StepFun's flagship model, built for agents that do real work.",
+                "supportsToolCall": true
+              },
+              {
+                "id": "mimo-v2.6-pro",
+                "name": "Xiaomi MiMo-V2.6-Pro",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.13,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high",
+                    "xhigh",
+                    "max"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": true
+                }
+              },
+              {
+                "id": "step-5-preview",
+                "name": "Step-5-Preview",
+                "contextWindow": 1000000,
+                "maxTokens": "***",
+                "creditMultiplier": 0.33,
+                "supportsImages": true,
+                "reasoning": {
+                  "supportedEfforts": [
+                    "low",
+                    "medium",
+                    "high"
+                  ],
+                  "defaultEffort": "high",
+                  "canDisableThinking": false
+                }
+              }
+            ],
+            "enabledModelIds": [
+              "deepseek-v4.1-flash",
+              "hy4flash-free"
+            ],
+            "imageModelIds": [
+              "deepseek-v4.1-flash",
+              "glm-5.3-flash",
+              "space-bunny",
+              "minimax-m3.1-flash",
+              "kimi-k3-1",
+              "hy4flash-free"
+            ],
+            "preferredImageModel": "",
+            "cnBase": "",
+            "imageToolEnabled": false,
+            "videoToolEnabled": false,
+            "preferredVideoModels": {},
+            "offModelIds": [],
+            "imageSelectionExplicit": true,
+            "contextBudgets": {},
+            "defaultThinkingEfforts": {},
+            "pool": {
+              "enabled": false,
+              "targetModelId": "hy4flash-free",
+              "probeInputTokens": "***",
+              "memberAccountIds": [
+                "09b44f73093e4f27012b0b39",
+                "501800766b0194282677720b",
+                "c3d701061db15b3b2fa8f651"
+              ],
+              "autoCheckin": true,
+              "growthRedeem": false,
+              "growthActivity": false,
+              "orderAccountIds": [
+                "c3d701061db15b3b2fa8f651",
+                "501800766b0194282677720b",
+                "09b44f73093e4f27012b0b39"
+              ]
+            }
+          }
+        },
+        "cliBridge": {
+          "enabled": false,
+          "binary": "",
+          "model": "",
+          "permissionMode": "dontAsk",
+          "effort": "",
+          "maxTurns": 10,
+          "timeoutSecs": 900,
+          "regionOrder": "cn,global",
+          "workingDir": "",
+          "allowedDirs": "",
+          "appendSystemPrompt": "",
+          "allowUnattended": false,
+          "maxReplyChars": 60000,
+          "injectResult": true,
+          "sessionContinuity": "auto",
+          "maxTurnsPerSessionHour": 6,
+          "maxTurnsPerHour": 20
+        },
+        "usageIdentity": true,
+        "keepPromptLast": true,
+        "sessionTitle": {
+          "enabled": true,
+          "model": "wb-lite"
+        }
+      }
+    },
+    "include:web-search-free": {
+      "name": "include:web-search-free",
+      "override": {
+        "provider": "auto",
+        "zhPool": [
+          "keenable",
+          "parallel",
+          "anysearch",
+          "firecrawl"
+        ],
+        "enPool": [
+          "keenable",
+          "parallel",
+          "firecrawl",
+          "anysearch"
+        ]
+      }
+    },
+    "include:better-sidebar": {
+      "name": "include:better-sidebar",
+      "override": {
+        "agentOpenTools": true,
+        "tabsEnabled": {
+          "git": false,
+          "terminal-bottom": false
+        },
+        "guideHidden": {
+          "@deepseek-ai/dsh-experimental-client-ui-forge::review": true,
+          "@deepseek-ai/dsh-client-ui-sidebar-terminal::new": true
+        }
+      }
+    }
+  },
+  "redacted": [
+    [
+      "providers",
+      "agnes",
+      "apiKeyEnv"
+    ],
+    [
+      "providers",
+      "lobsterai-plan",
+      "apiKeyEnv"
+    ],
+    [
+      "providers",
+      "lobsterai-plan",
+      "models",
+      "24",
+      "maxTokens"
+    ],
+    [
+      "providers",
+      "lobsterai-custom-12",
+      "apiKeyEnv"
+    ],
+    [
+      "providers",
+      "lobsterai-custom-13",
+      "apiKeyEnv"
+    ],
+    [
+      "providers",
+      "lobsterai-custom-14",
+      "apiKeyEnv"
+    ],
+    [
+      "providers",
+      "opencode-go",
+      "apiKeyEnv"
+    ],
+    [
+      "providers",
+      "opencode-go",
+      "models",
+      "0",
+      "maxTokens"
+    ],
+    [
+      "providers",
+      "opencode-go",
+      "models",
+      "1",
+      "maxTokens"
+    ],
+    [
+      "providers",
+      "opencode-go",
+      "models",
+      "2",
+      "maxTokens"
+    ],
+    [
+      "providers",
+      "opencode-console",
+      "apiKeyEnv"
+    ],
+    [
+      "providers",
+      "opencode-console",
+      "models",
+      "0",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "0",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "1",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "2",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "3",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "4",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "5",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "6",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "7",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "8",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "9",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "10",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "11",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "12",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "13",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "14",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "15",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "16",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "17",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "18",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "19",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "20",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "21",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "22",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "23",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "24",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "25",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "26",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "27",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "28",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "29",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "30",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "31",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "32",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "33",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "34",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "35",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "lastCatalog",
+      "36",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "global",
+      "pool",
+      "probeInputTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "0",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "1",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "2",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "3",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "4",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "5",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "6",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "7",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "8",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "9",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "10",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "11",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "12",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "13",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "14",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "15",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "16",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "lastCatalog",
+      "17",
+      "maxTokens"
+    ],
+    [
+      "regions",
+      "cn",
+      "pool",
+      "probeInputTokens"
+    ]
+  ]
+}
