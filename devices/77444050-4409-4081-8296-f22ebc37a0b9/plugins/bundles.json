@@ -1,0 +1,1338 @@
+{
+  "schema": 1,
+  "device": {
+    "id": "77444050-4409-4081-8296-f22ebc37a0b9",
+    "name": "DESKTOP-F22AM7E",
+    "platform": "win32"
+  },
+  "bundles": [
+    {
+      "name": "dshmarket",
+      "version": "1.85.2",
+      "spec": "dshmarket@1.85.2",
+      "enabled": true,
+      "saveExact": true
+    },
+    {
+      "name": "billion-context",
+      "version": "0.1.219",
+      "spec": "billion-context@0.1.219",
+      "enabled": true,
+      "saveExact": true
+    },
+    {
+      "name": "dsh-connect-sensenova-token-plan",
+      "version": "0.10.1",
+      "spec": "dsh-connect-sensenova-token-plan@0.10.1",
+      "enabled": true,
+      "saveExact": true
+    },
+    {
+      "name": "@yolk_vat-y/dsh-project-memory",
+      "version": "0.7.3",
+      "spec": "@yolk_vat-y/dsh-project-memory@0.7.3",
+      "enabled": true,
+      "saveExact": true
+    },
+    {
+      "name": "dsh-connect-workbuddy",
+      "version": "5.35.2",
+      "spec": "dsh-connect-workbuddy@5.35.2",
+      "enabled": true,
+      "saveExact": true
+    },
+    {
+      "name": "dsh-context",
+      "version": "0.90.0",
+      "spec": "dsh-context@0.90.0",
+      "enabled": true,
+      "saveExact": true
+    },
+    {
+      "name": "dsh-unlag",
+      "version": "1.17.14",
+      "spec": "dsh-unlag@1.17.14",
+      "enabled": true,
+      "saveExact": true
+    },
+    {
+      "name": "dsh-rewind-plugin",
+      "version": "0.26.0",
+      "spec": "dsh-rewind-plugin@0.26.0",
+      "enabled": true,
+      "saveExact": true
+    },
+    {
+      "name": "dsh-free-search",
+      "version": "0.9.95",
+      "spec": "dsh-free-search@0.9.95",
+      "enabled": true,
+      "saveExact": true
+    },
+    {
+      "name": "dsh-better-sidebar",
+      "version": "0.33.0",
+      "spec": "dsh-better-sidebar@0.33.0",
+      "enabled": true,
+      "saveExact": true
+    },
+    {
+      "name": "@deepseek-ai/dsh-subagent-codex",
+      "version": "0.2.2-rc.1",
+      "spec": "@deepseek-ai/dsh-subagent-codex@0.2.2-rc.5",
+      "enabled": false,
+      "saveExact": true
+    },
+    {
+      "name": "@linxin666/dsh-client-ui-skill-explorer",
+      "version": "0.3.19",
+      "spec": "@linxin666/dsh-client-ui-skill-explorer@0.3.19",
+      "enabled": false,
+      "saveExact": true
+    },
+    {
+      "name": "@mars-sea/dsh-commandcode-provider",
+      "version": "0.15.4",
+      "spec": "@mars-sea/dsh-commandcode-provider@0.15.4",
+      "enabled": false,
+      "saveExact": true
+    },
+    {
+      "name": "dsh-agy-link",
+      "version": "0.4.70",
+      "spec": "dsh-agy-link@0.4.70",
+      "enabled": false,
+      "saveExact": true
+    },
+    {
+      "name": "dsh-help-me-to-ask",
+      "version": "1.0.5",
+      "spec": "dsh-help-me-to-ask@1.0.5",
+      "enabled": false,
+      "saveExact": true
+    },
+    {
+      "name": "dsh-mobile-plugin",
+      "version": "0.5.144",
+      "spec": "dsh-mobile-plugin@0.5.144",
+      "enabled": false,
+      "saveExact": true
+    },
+    {
+      "name": "dsh-windows-mcp",
+      "version": "0.2.4",
+      "spec": "dsh-windows-mcp@0.2.4",
+      "enabled": false,
+      "saveExact": true
+    },
+    {
+      "name": "dsh-xdpool",
+      "version": "3.0.7",
+      "spec": "dsh-xdpool@3.0.7",
+      "enabled": false,
+      "saveExact": true
+    }
+  ],
+  "plugins": [
+    {
+      "id": "include",
+      "enabled": true,
+      "name": "cordis:include"
+    },
+    {
+      "id": "include:tool-plugin-manager",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-plugin-manager/tools"
+    },
+    {
+      "id": "include:plugin-manager",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-plugin-manager"
+    },
+    {
+      "id": "include:timer",
+      "enabled": true,
+      "name": "@deepseek-ai/cordis-plugin-timer"
+    },
+    {
+      "id": "include:hmr",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-hmr"
+    },
+    {
+      "id": "include:llm",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-llm"
+    },
+    {
+      "id": "include:deepseek-llm-api-extensions",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-deepseek-llm-api-extensions"
+    },
+    {
+      "id": "include:session",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session"
+    },
+    {
+      "id": "include:session-log-deepseek",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-log-deepseek"
+    },
+    {
+      "id": "include:typert",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-typert-registry"
+    },
+    {
+      "id": "include:typert-loader",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-typert-loader"
+    },
+    {
+      "id": "include:typert-gateway",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-api-gateway"
+    },
+    {
+      "id": "include:remote-access",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-api-remote-access"
+    },
+    {
+      "id": "include:session-title",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-title"
+    },
+    {
+      "id": "include:session-title-llm",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-title-first-prompt-llm"
+    },
+    {
+      "id": "include:user-questions",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-user-questions"
+    },
+    {
+      "id": "include:agent",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-agent"
+    },
+    {
+      "id": "include:plugin-package-inventory-deepseek",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-plugin-package-inventory-deepseek"
+    },
+    {
+      "id": "include:agent-default-model",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-agent-default-model"
+    },
+    {
+      "id": "include:jobs",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-jobs-local"
+    },
+    {
+      "id": "include:llm-retry",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-llm-retry"
+    },
+    {
+      "id": "include:config-editor",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-config-editor"
+    },
+    {
+      "id": "include:settings",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-settings"
+    },
+    {
+      "id": "include:authorization",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-authorization"
+    },
+    {
+      "id": "include:deepseek-account",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-deepseek-account"
+    },
+    {
+      "id": "include:credentials",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-credentials-local"
+    },
+    {
+      "id": "include:llm-pi-ai",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-llm-pi-ai"
+    },
+    {
+      "id": "include:session-persistence-jsonl",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-persistence-jsonl"
+    },
+    {
+      "id": "include:attachment-local",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-attachment-local"
+    },
+    {
+      "id": "include:session-query-sqlite",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-query-sqlite"
+    },
+    {
+      "id": "include:working-directory",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-working-directory"
+    },
+    {
+      "id": "include:tool-working-directory",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-tool-working-directory"
+    },
+    {
+      "id": "include:session-projection",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-projection"
+    },
+    {
+      "id": "include:storage",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-storage"
+    },
+    {
+      "id": "include:storage-json",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-storage-json"
+    },
+    {
+      "id": "include:storage-domain",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-storage-domain"
+    },
+    {
+      "id": "include:session-projection-cache",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-projection-cache"
+    },
+    {
+      "id": "include:otel",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-otel"
+    },
+    {
+      "id": "include:session-telemetry-otel",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-telemetry-otel"
+    },
+    {
+      "id": "include:subprocess",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-subprocess-local"
+    },
+    {
+      "id": "include:sandbox",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-sandbox-local"
+    },
+    {
+      "id": "include:sandbox-policy",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-sandbox-policy"
+    },
+    {
+      "id": "include:bash-sandbox",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-bash-sandbox"
+    },
+    {
+      "id": "include:pwsh-sandbox",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-pwsh-sandbox"
+    },
+    {
+      "id": "include:approval",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-user-approval"
+    },
+    {
+      "id": "include:permission",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-permission-presets"
+    },
+    {
+      "id": "include:shell-env",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-shell-env"
+    },
+    {
+      "id": "include:tool-bash",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-bash"
+    },
+    {
+      "id": "include:tool-pwsh",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-pwsh"
+    },
+    {
+      "id": "include:tool-jobs",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-jobs"
+    },
+    {
+      "id": "include:fs-observation-policy",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-fs-observation-policy"
+    },
+    {
+      "id": "include:tool-fs",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-fs"
+    },
+    {
+      "id": "include:tool-fs-search",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-fs-search"
+    },
+    {
+      "id": "include:agent-instructions",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-agent-instructions"
+    },
+    {
+      "id": "include:skill",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-skill"
+    },
+    {
+      "id": "include:skill-filesystem",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-skill-filesystem"
+    },
+    {
+      "id": "include:tool-skill",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-skill"
+    },
+    {
+      "id": "include:commands",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-commands"
+    },
+    {
+      "id": "include:command-feedback",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-command-feedback"
+    },
+    {
+      "id": "include:goal",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-goal"
+    },
+    {
+      "id": "include:goal-round-driver",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-goal-round-driver"
+    },
+    {
+      "id": "include:command-goal",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-command-goal"
+    },
+    {
+      "id": "include:plan-mode",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-plan-mode"
+    },
+    {
+      "id": "include:token-meter",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-token-meter"
+    },
+    {
+      "id": "include:compaction-basic",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-compaction-basic"
+    },
+    {
+      "id": "include:command-compact",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-command-compact"
+    },
+    {
+      "id": "include:subagent",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-subagent"
+    },
+    {
+      "id": "include:agent-team",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-agent-team"
+    },
+    {
+      "id": "include:tool-agent-team",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-tool-agent-team"
+    },
+    {
+      "id": "include:subagent-spawn-in-process",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-subagent-spawn-in-process"
+    },
+    {
+      "id": "include:subagent-fork-in-process",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-subagent-fork-in-process"
+    },
+    {
+      "id": "include:tool-subagent-control",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-subagent-control"
+    },
+    {
+      "id": "include:tool-subagent",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-subagent"
+    },
+    {
+      "id": "include:tool-subagent-fork",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-subagent"
+    },
+    {
+      "id": "include:ptc-runtime",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-ptc-runtime-node"
+    },
+    {
+      "id": "include:workflow-ptc",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-workflow-ptc"
+    },
+    {
+      "id": "include:tool-workflow",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-workflow"
+    },
+    {
+      "id": "include:timeout-policy",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-tool-call-timeout-policy"
+    },
+    {
+      "id": "include:spill-local",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-spill-local"
+    },
+    {
+      "id": "include:spill-policy",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-spill-policy"
+    },
+    {
+      "id": "include:session-checkpoint-policy",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-checkpoint-policy"
+    },
+    {
+      "id": "include:tool-result-pruner",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-compaction-tool-result-pruner"
+    },
+    {
+      "id": "include:image-offload",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-compaction-image-offload"
+    },
+    {
+      "id": "include:tool-todo",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-todo"
+    },
+    {
+      "id": "include:tool-goal",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-goal"
+    },
+    {
+      "id": "include:repeat-tool-reminder",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-repeat-tool-reminder"
+    },
+    {
+      "id": "include:web",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-web"
+    },
+    {
+      "id": "include:web-search-deepseek",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-web-search-deepseek"
+    },
+    {
+      "id": "include:web-deepseek-api",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-web-deepseek-api"
+    },
+    {
+      "id": "include:web-fetch-http",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-web-fetch-http"
+    },
+    {
+      "id": "include:tool-web",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-web"
+    },
+    {
+      "id": "include:mcp-resources",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-mcp-resources"
+    },
+    {
+      "id": "include:tools",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-tools"
+    },
+    {
+      "id": "include:tool-executor-native",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-tool-executor-native"
+    },
+    {
+      "id": "include:tool-executor-ptc",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-executor-ptc"
+    },
+    {
+      "id": "include:system-prompt",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-system-prompt"
+    },
+    {
+      "id": "include:agent-loop",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-agent-loop"
+    },
+    {
+      "id": "include:fs-sandbox",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-fs-sandbox"
+    },
+    {
+      "id": "include:llm-deepseek",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-llm-deepseek-api-key"
+    },
+    {
+      "id": "include:llm-deepseek-account",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-llm-deepseek-account"
+    },
+    {
+      "id": "include:desktop-product-telemetry",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-host-product-telemetry-otel"
+    },
+    {
+      "id": "include:product-analytics",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-product-analytics"
+    },
+    {
+      "id": "include:subagent-model-selection-settings",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-tool-subagent/model-selection-settings"
+    },
+    {
+      "id": "include:message-feedback",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-message-feedback"
+    },
+    {
+      "id": "include:session-log-download",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-log-export"
+    },
+    {
+      "id": "include:open-in-app",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-host-open-in-app"
+    },
+    {
+      "id": "include:ui-file-actions",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-file-actions"
+    },
+    {
+      "id": "include:ui-context-menu",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-context-menu"
+    },
+    {
+      "id": "include:ui-open-in-app",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-open-in-app"
+    },
+    {
+      "id": "include:workspace",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-workspace"
+    },
+    {
+      "id": "include:session-reference",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-reference"
+    },
+    {
+      "id": "include:file-reference-local",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-file-reference-local"
+    },
+    {
+      "id": "include:session-stats",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-stats"
+    },
+    {
+      "id": "include:session-turn-outline",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-turn-outline"
+    },
+    {
+      "id": "include:directory-picker",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-host-directory-picker-auto"
+    },
+    {
+      "id": "include:plugin-inventory",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-host-plugin-inventory"
+    },
+    {
+      "id": "include:session-controller",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-api-session-controller"
+    },
+    {
+      "id": "include:job-controller",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-api-job-controller"
+    },
+    {
+      "id": "include:terminal-controller",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-api-terminal-controller"
+    },
+    {
+      "id": "include:workspace-files",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-api-workspace-files"
+    },
+    {
+      "id": "include:schedule",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-schedule"
+    },
+    {
+      "id": "include:ui-settings-account",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-settings-account"
+    },
+    {
+      "id": "include:ui-account-notifications",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-account-notifications"
+    },
+    {
+      "id": "include:settings-controller",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-api-settings-controller"
+    },
+    {
+      "id": "include:mcp-manager",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-mcp-manager"
+    },
+    {
+      "id": "include:workspace-controller",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-api-workspace-controller"
+    },
+    {
+      "id": "include:cordis-host-runner",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-cordis-host-runner"
+    },
+    {
+      "id": "include:cordis-inspect-providers",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-tool-cordis/host"
+    },
+    {
+      "id": "include:web-startup",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-web-app/startup"
+    },
+    {
+      "id": "include:webserver",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-host-webserver"
+    },
+    {
+      "id": "include:web-runtime",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-web-app"
+    },
+    {
+      "id": "include:harness-dev-context",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-harness-dev-context"
+    },
+    {
+      "id": "include:client-hmr",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-hmr"
+    },
+    {
+      "id": "include:modules",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-modules"
+    },
+    {
+      "id": "include:connection",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-connection"
+    },
+    {
+      "id": "include:file-upload",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-file-upload"
+    },
+    {
+      "id": "include:api-remotes",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-api-remotes"
+    },
+    {
+      "id": "include:cordis-client-runner",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-cordis-client-runner"
+    },
+    {
+      "id": "include:ui-theme",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-theme"
+    },
+    {
+      "id": "include:locale",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-locale"
+    },
+    {
+      "id": "include:shortcuts",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-shortcuts"
+    },
+    {
+      "id": "include:ui-shortcuts",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-shortcuts"
+    },
+    {
+      "id": "include:ui-layout",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-layout"
+    },
+    {
+      "id": "include:ui-renderer",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-renderer"
+    },
+    {
+      "id": "include:ui-session",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-session"
+    },
+    {
+      "id": "include:resources",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-resources"
+    },
+    {
+      "id": "include:ui-sidebar",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-sidebar"
+    },
+    {
+      "id": "include:ui-sidebar-right",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-sidebar-right"
+    },
+    {
+      "id": "include:office-kit",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-office-kit"
+    },
+    {
+      "id": "include:workspace-dependencies",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-tool-workspace-dependencies"
+    },
+    {
+      "id": "include:skill-office",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-skill-office"
+    },
+    {
+      "id": "include:ui-sidebar-documentpreview",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-sidebar-documentpreview"
+    },
+    {
+      "id": "include:ui-sidebar-browser",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-sidebar-browser"
+    },
+    {
+      "id": "include:ui-sidebar-terminal",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-sidebar-terminal"
+    },
+    {
+      "id": "include:ui-sidebar-files",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-sidebar-files"
+    },
+    {
+      "id": "include:ui-settings",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-settings"
+    },
+    {
+      "id": "include:ui-settings-general",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-settings-general"
+    },
+    {
+      "id": "include:ui-settings-models",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-settings-models"
+    },
+    {
+      "id": "include:ui-plugin-manager",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-plugin-manager"
+    },
+    {
+      "id": "include:ui-settings-plugin-inventory",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-settings-plugin-inventory"
+    },
+    {
+      "id": "include:ui-conversation",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-conversation"
+    },
+    {
+      "id": "include:ui-approval",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-approval"
+    },
+    {
+      "id": "include:message-quotes",
+      "enabled": false,
+      "name": "@deepseek-ai/dsh-message-quotes"
+    },
+    {
+      "id": "include:ui-chat",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-chat"
+    },
+    {
+      "id": "include:ui-brand-official",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-brand-official"
+    },
+    {
+      "id": "include:ui-attachment",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-attachment"
+    },
+    {
+      "id": "include:ui-file-drag",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-file-drag"
+    },
+    {
+      "id": "include:ui-tool",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-tool"
+    },
+    {
+      "id": "include:ui-cordis",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-cordis"
+    },
+    {
+      "id": "include:deliverable-file-references",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-deliverable-file-references"
+    },
+    {
+      "id": "include:ui-deliverables",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-deliverables"
+    },
+    {
+      "id": "include:workspace-changes",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-workspace-changes"
+    },
+    {
+      "id": "include:ui-workspace",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-workspace"
+    },
+    {
+      "id": "include:ui-workflow-run",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-workflow-run"
+    },
+    {
+      "id": "include:ui-input-trigger",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-input-trigger"
+    },
+    {
+      "id": "include:ui-commands",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-commands"
+    },
+    {
+      "id": "include:ui-skill",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-skill"
+    },
+    {
+      "id": "include:ui-agent-team",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-agent-team"
+    },
+    {
+      "id": "include:ui-subagent",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-subagent"
+    },
+    {
+      "id": "include:ui-reference",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-reference"
+    },
+    {
+      "id": "include:ui-secret-mask",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-secret-mask"
+    },
+    {
+      "id": "include:ui-jobs",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-jobs"
+    },
+    {
+      "id": "include:ui-schedule",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-schedule"
+    },
+    {
+      "id": "include:ui-goal",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-goal"
+    },
+    {
+      "id": "include:ui-message-feedback",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-message-feedback"
+    },
+    {
+      "id": "include:ui-model-selection",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-model-selection"
+    },
+    {
+      "id": "include:ui-permission",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-permission-presets"
+    },
+    {
+      "id": "include:ui-agent-preset",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-agent-preset"
+    },
+    {
+      "id": "include:entry-customization",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-entry-customization"
+    },
+    {
+      "id": "include:ui-settings-session-log",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-settings-session-log"
+    },
+    {
+      "id": "include:ui-settings-plugins",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-settings-plugins"
+    },
+    {
+      "id": "include:ui-settings-shell",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-settings-shell"
+    },
+    {
+      "id": "include:ui-settings-agent-loop",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-settings-agent-loop"
+    },
+    {
+      "id": "include:ui-settings-subagent",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-settings-subagent"
+    },
+    {
+      "id": "include:ui-settings-web-search",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-settings-web-search"
+    },
+    {
+      "id": "include:ui-plan",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-plan"
+    },
+    {
+      "id": "include:ui-user-questions",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-user-questions"
+    },
+    {
+      "id": "include:ui-trajectory",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-trajectory"
+    },
+    {
+      "id": "include:agent-preset-registry",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-agent-preset-registry"
+    },
+    {
+      "id": "include:preset-standard",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-agent-preset"
+    },
+    {
+      "id": "include:preset-ptc",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-agent-preset"
+    },
+    {
+      "id": "include:preset-minimal",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-agent-preset"
+    },
+    {
+      "id": "include:preset-cordis",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-agent-preset"
+    },
+    {
+      "id": "include:auto-review",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-experimental-auto-review"
+    },
+    {
+      "id": "include:experimental-inspector",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-experimental-inspector"
+    },
+    {
+      "id": "include:session-inspector",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-experimental-session-inspector"
+    },
+    {
+      "id": "include:client-ui-stats",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-experimental-client-ui-stats"
+    },
+    {
+      "id": "include:dsh-market",
+      "enabled": true,
+      "name": "dshmarket"
+    },
+    {
+      "id": "include:our-free-model",
+      "enabled": true,
+      "name": "dsh-our-free-model"
+    },
+    {
+      "id": "include:bili-native",
+      "enabled": true,
+      "name": "billion-context"
+    },
+    {
+      "id": "include:bili-compaction-gate",
+      "enabled": true,
+      "name": "billion-context/dsh-compaction-gate"
+    },
+    {
+      "id": "include:action-cards",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-action-cards"
+    },
+    {
+      "id": "include:client-ui-action-cards",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-action-cards"
+    },
+    {
+      "id": "include:creation-recommendations",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-creation-recommendations"
+    },
+    {
+      "id": "include:client-ui-creation-recommendations",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-creation-recommendations"
+    },
+    {
+      "id": "include:plugin-recommendations",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-plugin-recommendations"
+    },
+    {
+      "id": "include:client-ui-plugin-recommendations",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-plugin-recommendations"
+    },
+    {
+      "id": "include:worktree",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-experimental-worktree"
+    },
+    {
+      "id": "include:tool-worktree",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-experimental-tool-worktree"
+    },
+    {
+      "id": "include:forge",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-experimental-forge"
+    },
+    {
+      "id": "include:forge-github",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-experimental-forge-github"
+    },
+    {
+      "id": "include:forge-session",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-experimental-forge-session"
+    },
+    {
+      "id": "include:forge-panel",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-experimental-client-ui-forge"
+    },
+    {
+      "id": "include:plugin-market",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-plugin-market"
+    },
+    {
+      "id": "include:ui-plugin-market",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-plugin-market"
+    },
+    {
+      "id": "include:workspace-file-curator",
+      "enabled": true,
+      "name": "@local/workspace-file-curator"
+    },
+    {
+      "id": "include:dsh-connect-sensenova-token-plan",
+      "enabled": true,
+      "name": "dsh-connect-sensenova-token-plan"
+    },
+    {
+      "id": "include:project-memory",
+      "enabled": true,
+      "name": "@yolk_vat-y/dsh-project-memory"
+    },
+    {
+      "id": "include:dsh-connect-workbuddy",
+      "enabled": true,
+      "name": "dsh-connect-workbuddy"
+    },
+    {
+      "id": "include:dsh-context",
+      "enabled": true,
+      "name": "dsh-context"
+    },
+    {
+      "id": "include:dsh-unlag",
+      "enabled": true,
+      "name": "dsh-unlag"
+    },
+    {
+      "id": "include:dsh-rewind-plugin",
+      "enabled": true,
+      "name": "dsh-rewind-plugin"
+    },
+    {
+      "id": "include:web-search-free",
+      "enabled": true,
+      "name": "dsh-free-search"
+    },
+    {
+      "id": "include:better-sidebar",
+      "enabled": true,
+      "name": "dsh-better-sidebar"
+    },
+    {
+      "id": "include:recall",
+      "enabled": true,
+      "name": "dsh-recall"
+    },
+    {
+      "id": "include:optional-session-query-sqlite",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-session-query-sqlite"
+    },
+    {
+      "id": "include:optional-tool-session-query",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-tool-session-query"
+    },
+    {
+      "id": "include:one-pack",
+      "enabled": true,
+      "name": "dsh-one-pack"
+    },
+    {
+      "id": "dfcf2f62",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-host-directory-picker-native"
+    },
+    {
+      "id": "604fb62d",
+      "enabled": true,
+      "name": "@deepseek-ai/dsh-client-ui-directory-picker-native"
+    }
+  ]
+}
